@@ -1,0 +1,1 @@
+delete from t_user_account where user_id = '';
